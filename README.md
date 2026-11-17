@@ -4,7 +4,7 @@
 <p align="center">
   <img alt="World Cup" src="media/logos/LogoSphero.png" width="" height="350" />
   <h1 align="center">The World Cup Penalty: Using Robots to Teach Basic Programming Skills </h1>
-  <p align="center">A project for ... by team Corporate Code </p>
+  <p align="center">A project for students interested in programming by Team Corporate Code </p>
 </p>
 <!-- the emojis are not set in stone! If you'd like you can remove them entirely or select your own from https://gist.github.com/rxaviers/7360908 you are welcome to -->
 
