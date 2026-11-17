@@ -12,7 +12,7 @@
 The objective of the workshop is to teach students basic programming skills like if/then and if/else statements using block coding.
 <!-- You can look at other TAP projects if you need a better idea of how to describe your workshops objectives -->
 
-This workshop has participants do ...
+This workshop has students will use if/else statements to learn how to manipulate the code so Sphero either goes straight into the goal or, if Cozmo is in the middle, angles left or right to score.
 
 ## :bulb: Project Information
 <!-- 
