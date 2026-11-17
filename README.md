@@ -42,12 +42,12 @@ You can select from a range of audiences or a single auidience. Examples:
 
 <!-- videos can also be dragged and dropped into markdown files if you want them embedded -->
 
-## :pencil2: Team: Team Name
+## :pencil2: Team: Corporate Code
 
 <!-- Use the team photo of your choice once youve uploaded it to the team photo folder within the media folder -->
 <img alt="art featuring Mikayla, Anette, Maria" src = "media/team photos/Girlies2.png" width="" height="300">
 
-> (From left to right: Batman,  Wonder Woman, Superman.)
+> (From left to right: Mikayla, Anette, Maria.)
 <!-- replace with full names of your team members -->
 
 * Mikayla Thompkins
