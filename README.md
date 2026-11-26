@@ -61,7 +61,16 @@ You can select from a range of audiences or a single auidience. Examples:
 
 
 ## :page_with_curl: Project Description
-A more thorough description of your project. Not a full walkthrough, but describe the different sections of your project and the gist of what participants will be doing when interacting with it and what they'll learn.
+
+**The World Cup Penalty** is an interactive, hands-on robotics workshop developed by Team Corporate Code for the Technology Ambassador Program (TAP) at Georgia Gwinnett College. Designed for learners ranging from K–12 to college students with little or no prior coding experience, the workshop introduces foundational programming concepts—specifically **conditional logic (`if/then` and `if/else` statements)**, **sequencing**, **angles**, **speed**, and **iteration**—through a simulated World Cup penalty shootout.
+
+Instead of learning syntax on a static screen, participants program a **Sphero BOLT** robot using the **Sphero Edu** app to act as a soccer striker aiming for a goal guarded by a **Cozmo** robot goalkeeper. By breaking the activity into progressive challenges, students see how abstract code translates directly into real-world physical movement:
+
+* **Phase 1: Fundamentals & Calibration (Straight Shots):** Participants start by connecting to their Sphero BOLT, calibrating its aim, and writing basic sequential movement blocks to control heading, speed, and duration so the robot drives cleanly into an open goal.
+* **Phase 2: Introducing Conditional Logic (`if/else` Decisions):** Once the goalkeeper (Cozmo) enters the center of the net, a straight shot is no longer enough. Participants implement `if/else` conditional blocks so the Sphero BOLT evaluates the goalkeeper's position and dynamically chooses whether to shoot straight ahead or angle left or right around the defender to score.
+* **Phase 3: Testing, Debugging & Competition:** Students test their algorithms on the field, fine-tune their angles and power based on real-time feedback, and compete in a friendly penalty shootout challenge—reinforcing computational thinking and problem-solving through trial and error.
+
+By the end of the session, participants leave with a practical understanding of how conditional statements allow software and robots to make decisions, along with exposure to block-based and text-based programming in a collaborative, game-inspired environment.
 
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
