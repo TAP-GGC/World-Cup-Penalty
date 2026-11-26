@@ -89,12 +89,12 @@ If you're interested in more workshops that utilize Scratch, check out [Space Me
   <img alt="logo sphero" src = "media/logos/images (1).jpg" width="200" height="200"/>
 </p>
 
-* [Scratch](https://scratch.mit.edu/) is a block-based programming language developed by the MIT Media Lab as an education tool for children to learn computing in a fun and interactive way.
+* [Scratch](https://edu.sphero.com/code/editor/6d14c06c-41bc-40bf-a0b2-5f6def468508) is a block-based programming language developed by the MIT Media Lab as an education tool for children to learn computing in a fun and interactive way.
 * Scratch has drag-and-drop interfaces. Unlike text-based programming language like Java or C where you physically type every line of code, in Scratch, you can drag and drop pre-made codes and organize them into an algorithm. It's like solving a jigsaw puzzle!
 * Explain why your team chose this technology for this workshop.
 
 <p align="center">
-<img src = "media/technology/block-based language.png" width ="400" height="200">
+<img src = "media/technology/Screenshot 2026-10-27 231931.png" width ="400" height="200">
 </p>
 
 ## Project Setup/Installation 
