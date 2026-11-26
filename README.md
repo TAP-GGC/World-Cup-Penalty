@@ -93,10 +93,12 @@ If you're interested in more workshops that utilize Scratch, check out [Space Me
 * The app supports multiple levels of programming—including Draw, Scratch-based drag-and-drop blocks, and text-based JavaScript/Python—allowing beginners to build algorithms visually without worrying about syntax errors while offering room to grow into text coding.
 * **Why we chose it:** We chose Sphero Edu paired with Sphero BOLT robots because it turns abstract programming concepts like conditionals (`if/else` statements), angles, speed, and loops into immediate, physical action. Simulating a World Cup penalty shootout gives participants a fun, intuitive goal where they can instantly see how changes in their code affect the robot's movement and accuracy on the field.
 
-<p align="center">
-  <img alt="Sphero Edu block code screenshot" src="media/technology/Screenshot 2026-10-27 231931.png" width="200" />
-  <img alt="Sphero Edu blocking code interface" src="media/technology/edublockingcode.png" width="200" />
-</p>
+<table align="center">
+  <tr>
+    <td valign="middle"><img alt="Sphero Edu JavaScript code screenshot" src="media/technology/JavaScriptcode.png" width="240" /></td>
+    <td valign="top"><img alt="Sphero Edu blocking code interface" src="media/technology/edublockingcode.png" width="200" /></td>
+  </tr>
+</table>
 
 ## Project Setup/Installation 
 <i> This section is dedicated to linking to .md files in your documents/tutorial/ folder that will contain instructions on installation
