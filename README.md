@@ -124,7 +124,7 @@ Example:
 5. You may also replace the arrow keys with a Makey Makey. 
 
 ## Short Demo Instructions 
-[Demo Video on how to install and play our game](https://youtu.be/mA80Aa55t-U)
+[Demo Video on how to install and play our game]([https://youtu.be/mA80Aa55t-U](https://drive.google.com/drive/folders/1VSBAMRn0ynfLVAAhmxy-VwX4mKpvuwoM?usp=drive_link))
 
 ## Workshop Instructions 
 [Click here to view workshop walkthrough pdf file](/documents/tutorial%20materials/Scratch%20Workshop%20Walkthrough.pdf)
