@@ -89,9 +89,9 @@ If you're interested in more workshops that utilize Scratch, check out [Space Me
   <img alt="logo sphero" src = "media/logos/images (1).jpg" width="200" height="200"/>
 </p>
 
-* [Scratch](https://edu.sphero.com/code/editor/6d14c06c-41bc-40bf-a0b2-5f6def468508) is a block-based programming language developed by the MIT Media Lab as an education tool for children to learn computing in a fun and interactive way.
-* Scratch has drag-and-drop interfaces. Unlike text-based programming language like Java or C where you physically type every line of code, in Scratch, you can drag and drop pre-made codes and organize them into an algorithm. It's like solving a jigsaw puzzle!
-* Explain why your team chose this technology for this workshop.
+* [Sphero Edu](https://edu.sphero.com/code/editor/6d14c06c-41bc-40bf-a0b2-5f6def468508) is an interactive programming platform designed to teach coding and robotics through hands-on experimentation with Sphero robots (such as the Sphero BOLT).
+* The app supports multiple levels of programming—including Draw, Scratch-based drag-and-drop blocks, and text-based JavaScript/Python—allowing beginners to build algorithms visually without worrying about syntax errors while offering room to grow into text coding.
+* **Why we chose it:** We chose Sphero Edu paired with Sphero BOLT robots because it turns abstract programming concepts like conditionals (`if/else` statements), angles, speed, and loops into immediate, physical action. Simulating a World Cup penalty shootout gives participants a fun, intuitive goal where they can instantly see how changes in their code affect the robot's movement and accuracy on the field.
 
 <p align="center">
 <img src = "media/technology/Screenshot 2026-10-27 231931.png" width ="400" height="200">
