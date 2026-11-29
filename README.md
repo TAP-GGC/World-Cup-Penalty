@@ -29,12 +29,12 @@ You can select from a range of audiences or a single auidience. Examples:
     K-12
   You will be presenting most often to your peers who are taking introductory technology classes, so more often than not you should be including college in your target audience range. 
 -->
-* <b>Difficulty Level:</b> Choose your workshop difficulty (Beginner/Intermediate/Advanced)
-* <b>Target Audience:</b> K12 - College (edit .md file to view all options presented in the markdown comments)
-* <b>Duration of Workshop:</b> How long your workshop takes (1 hour, 30 minutes, etc.) 
-* <b>Needed Materials:</b> Materials needed to do your workshop (computer with keyboard, sphero, etc.)
-* <b>Learning Outcomes:</b> The primary goal of this project is to teach participants ...
-* <b>Your Main Technology</b> Name of Technology and then a brief descriptor. You will go more in depth on the technology used in a different section. 
+* <b>Difficulty Level:</b> Advanced (Beginner/Intermediate/Advanced)
+* <b>Target Audience:</b> K12 - College
+* <b>Duration of Workshop:</b> (1 hour, 30 minutes,) 
+* <b>Needed Materials:</b>  (Tablets, sphero, Cozmo.)
+* <b>Learning Outcomes:</b> The learning outcome of this workshop is to teach K–12 and college students basic programming skills using block coding. Students will learn how to use if/then and if/else statements to create decisions and outcomes within a World Cup Penalty. They will develop problem-solving, logical thinking, and creativity skills while learning the basics of computer programming.
+* <b>Your Main Technology</b> The main technology used in this workshop is block-based programming. Students will use visual coding blocks to understand programming concepts, create conditional statements, and control the outcomes.
 * [Technology Ambassador Program](https://tapggc.org/) <b>(TAP)</b> is a project-based class that provides a collaborative environment for students to work with their fellow classmates on a semester-long project using technologies of their choice. TAP strives to increase participation in IT through numerous outreach activities and workshops that are designed to showcase the creative and fun side of technology.
 <!-- Commercial Video stored in the Media folder will be linked here -->
 
@@ -74,7 +74,7 @@ By the end of the session, participants leave with a practical understanding of 
 
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
-1. Team Member, Team Member, Team Member, John Doe, Jane Doe. "A Real Fake Workshop", Fake Event, April 1, 2024, Georgia Gwinnett College.  
+1. Mikayla Thompkins , Maria Estrada, Anette Manjarrez, Dr.Doloc- Mihu, Dr.Robertson "World Cup Penalty, November 30th, 2026, Georgia Gwinnett College.  
 
 ## :open_hands: Outreach
 <i>List the outreach events your team has participated in. </i>
@@ -83,8 +83,8 @@ Example:
 
 1. <b>TAP Expo</b>, October 1, 2026, Georgia Gwinnett College: to promote the IT field and encourage college students to sign up for TAP.
 2. <b>Class Workshops</b>, Oct.29th - Nov.3rd, 2026, Georgia Gwinnett College: to promote the IT field to non-IT students.
-3. <b>CCSC Conference<b> Oct.23-24,
-4. <b>CREATES<b> Oct. 13th, 
+3. <b>CCSC Conference<b> Oct.23-24
+4. <b>CREATES<b> Oct. 13th
 
 ## :mag_right: Similar Projects
 <i>Use this section to link to a project done in the TAP program that is related in some way to your own. This can be a sister project done during your TAP semester or a TAP project done in the past. Example: </i> 
