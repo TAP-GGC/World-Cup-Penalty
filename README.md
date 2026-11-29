@@ -29,7 +29,7 @@ You can select from a range of audiences or a single auidience. Examples:
     K-12
   You will be presenting most often to your peers who are taking introductory technology classes, so more often than not you should be including college in your target audience range. 
 -->
-* <b>Difficulty Level:</b> Advanced (Beginner/Intermediate/Advanced)
+* <b>Difficulty Level:</b> Beginner, Intermediate 
 * <b>Target Audience:</b> K12 - College
 * <b>Duration of Workshop:</b> (1 hour, 30 minutes,) 
 * <b>Needed Materials:</b>  (Tablets, sphero, Cozmo.)
