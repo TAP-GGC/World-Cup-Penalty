@@ -127,12 +127,10 @@ Your repo doesn't have to have every section used below. This is just an example
 
 ## Usage
 <i> Describe HOW to use your game. </i> 
-Example: 
-1. Press the Left arrow key to move to the left.
-2. Press the Right arrow key to move to the right.
-3. Press the Up arrow key to move up.
-4. Press the Down arrow key to move down.
-5. You may also replace the arrow keys with a Makey Makey. 
+1. Drag the "roll _ at _ speed for_" , if _ then _ else _" and/or "if _ then _" blocks
+2. Depending if the condition is true or false add the movement block at any degree, speed,and duration to make the goal
+3. Line up your Sphero as far as you would like and place your Cozmo where every you would like
+4. Set up your block code and shoot your goal!
 
 ## Short Demo Instructions 
 [Click here to watch our demo and play the game!](https://drive.google.com/drive/folders/1VSBAMRn0ynfLVAAhmxy-VwX4mKpvuwoM?usp=drive_link)
