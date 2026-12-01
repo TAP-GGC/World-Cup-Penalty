@@ -87,7 +87,7 @@ Example:
 
 ## :mag_right: Similar Projects
 
-If you're interested in more workshops that utilize Scratch, check out [Space Mechanic](https://github.com/TAP-GGC/NinjaTurtles)!
+If you're interested in more workshops that utilize Sphero, check out [Ball is Life](https://github.com/TAP-GGC/ball-is-life)!
 
 ## :computer: Technology
 <!-- be sure to use the alt text feature in case anybody viewing your repo is using  screen reader! you want your workshop to be as accessible as possible -->
