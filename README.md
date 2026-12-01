@@ -109,16 +109,11 @@ If you're interested in more workshops that utilize Scratch, check out [Space Me
 [View The Sphero Soccer Playbook (PDF)](documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)
 
 ## Project Setup/Installation 
-<i> This section is dedicated to linking to .md files in your documents/tutorial/ folder that will contain instructions on installation
-
-Your repo doesn't have to have every section used below. This is just an example so you can get an idea of what your own repo should look like</i>
+[Watch Sphero set up](https://www.youtube.com/watch?v=SqOiO4TFXNo&t=247s)
 
 ### Opening a blank Sphero Edu page 
-[Click here to go to the main home](https://edu.sphero.com/code)
+[Open Sphero Edu Code](https://edu.sphero.com/code)
 
-[Video with Scratch instructions](https://youtu.be/v-GUbj7DMEE)
-
-<!-- if your project uses scratch, you can reuse any of these instructions (be sure to include CS First alternatives) -->
 ## CS First Installation Walkthrough
 [Click here to view instructions](/documents/tutorial%20materials/CS%20FIRST/CS%20First%20Walkthrough.md)
 
