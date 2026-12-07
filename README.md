@@ -130,9 +130,5 @@ If you're interested in more workshops that utilize Sphero, check out [Ball is L
 ## Short Demo Instructions 
 [Click here to watch our demo and play the game!](https://drive.google.com/drive/folders/1VSBAMRn0ynfLVAAhmxy-VwX4mKpvuwoM?usp=drive_link)
 
-## Workshop Instructions 
-[Click here to view workshop walkthrough pdf file](/documents/tutorial%20materials/Scratch%20Workshop%20Walkthrough.pdf)
-
-[Our Game Workshop Video](https://youtu.be/Mtsre0iMStM)
 
 
