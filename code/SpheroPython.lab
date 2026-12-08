@@ -1,0 +1,23 @@
+{
+  "name": "SpheroPython",
+  "data": "16;javascript&async def start_program():\n    # TEACHING STEP: True or False?\n    cozmoIsBlocking = False\n    if cozmoIsBlocking == False:\n        # If Cozmo is in the middle, shoot left!\n        await set_main_led({'r': 255, 'g': 0, 'b': 0})\n        # Red light\n        await roll(270, 60, 2)\n    else:\n        # Else (Cozmo is NOT in the middle), shoot straight!\n        await set_main_led({'r': 0, 'g': 255, 'b': 0})\n        # Green light\n        await roll(0, 60, 2)",
+  "program_type": "text",
+  "robots": [
+    {
+      "type": "NONE",
+      "name": "robotName",
+      "prefix": "",
+      "id": 19,
+      "alias": "NONE"
+    },
+    {
+      "type": "NONE",
+      "name": "robotName",
+      "prefix": "",
+      "id": 9,
+      "alias": "NONE"
+    }
+  ],
+  "modified_date": "2026-12-08T21:38:10.415Z",
+  "identifier": "7432fa5d-1ad3-4d03-ba19-7a26aeef3789"
+}

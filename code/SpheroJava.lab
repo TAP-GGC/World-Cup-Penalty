@@ -1,0 +1,15 @@
+{
+  "name": "SpheroJava",
+  "data": "16;javascript&async function startProgram() {\n    // TEACHING STEP: True or False?\n    var cozmoIsBlocking = false;\n\n    if (cozmoIsBlocking === false) {\n        // If Cozmo is in the middle, shoot left!\n        await setMainLed({ r: 255, g: 0, b: 0 }); // Red light\n        await roll(270, 60, 2);\n\n    } else {\n        // Else (Cozmo is NOT in the middle), shoot straight!\n        await setMainLed({ r: 0, g: 255, b: 0 }); // Green light\n        await roll(0, 60, 2);\n    }\n}\n",
+  "program_type": "text",
+  "robots": [
+    {
+      "id": 19
+    },
+    {
+      "id": 9
+    }
+  ],
+  "modified_date": "2026-12-08T21:37:38.748Z",
+  "identifier": "727fc24a-2e41-45d1-8f57-932050901297"
+}
