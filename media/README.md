@@ -1,1 +1,1 @@
-Images of any type (png, gif, etc.) should be placed somewhere within the folders inside the media folder. Make a new folder for each event if you have multiple photos.
+<img width="2880" height="2160" alt="image" src="https://github.com/user-attachments/assets/332eb354-0954-4041-8887-f767f81b0967" />
