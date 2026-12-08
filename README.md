@@ -107,10 +107,18 @@ If you're interested in more workshops that utilize Sphero, check out [Ball is L
 ## Project Setup/Installation 
 [Watch Sphero Set Up](https://www.youtube.com/watch?v=SqOiO4TFXNo&t=247s)
 
-### Opening a blank Sphero Edu page 
-[Open Sphero Edu Code](https://edu.sphero.com/code)
-[View The Sphero Soccer Playbook (PDF)](documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)
-[code](https://github.com/TAP-GGC/World-Cup-Penalty/tree/main/code/SpheroPython.lab)
+### Opening Sphero Edu & Accessing Project Resources
+Use the links below to launch the coding workspace, review the activity guide, or download our pre-built World Cup Penalty programs:
+
+* **[Open Sphero Edu Code](https://edu.sphero.com/code)** — Launches a blank Sphero Edu coding workspace (if you are not signed in, you will see a *"You have no programs"* screen where you can select **Create** to start a new program from scratch or import one of our code files below).
+* **[View The Sphero Soccer Playbook (PDF)](documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)** — A reference guide explaining what each coding block does, along with a HEX color table for participants coding in JavaScript.
+
+
+### Workshop Code Files (Block, Python & JavaScript)
+Download our completed World Cup Penalty code files from the [`code/`](code/) folder and import them directly into Sphero Edu:
+* **[Block Coding Version (Scratch Blocks)](code/NOVASPHERE1.lab.lab.sb3)** — Visual drag-and-drop `if/else` block code used for the main workshop activity.
+* **[Python Version](https://github.com/TAP-GGC/World-Cup-Penalty/tree/main/code/SpheroPython.lab.sb3)** — Text-based Python implementation of the penalty shootout logic.
+* **[JavaScript Version](code/SpheroJava.lab.sb3)** — Text-based JavaScript implementation for advanced learners.
 
 ## CS First Installation Walkthrough
 [Click here to view instructions](/documents/tutorial%20materials/CS%20FIRST/CS%20First%20Walkthrough.md)
