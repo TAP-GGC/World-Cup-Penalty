@@ -103,13 +103,14 @@ If you're interested in more workshops that utilize Sphero, check out [Ball is L
   </tr>
 </table>
 
-[View The Sphero Soccer Playbook (PDF)](documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)
 
 ## Project Setup/Installation 
 [Watch Sphero Set Up](https://www.youtube.com/watch?v=SqOiO4TFXNo&t=247s)
 
 ### Opening a blank Sphero Edu page 
 [Open Sphero Edu Code](https://edu.sphero.com/code)
+[View The Sphero Soccer Playbook (PDF)](documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)
+[code](https://github.com/TAP-GGC/World-Cup-Penalty/tree/main/code/SpheroPython.lab)
 
 ## CS First Installation Walkthrough
 [Click here to view instructions](/documents/tutorial%20materials/CS%20FIRST/CS%20First%20Walkthrough.md)
