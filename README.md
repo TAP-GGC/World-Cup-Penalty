@@ -74,15 +74,12 @@ By the end of the session, participants leave with a practical understanding of 
 
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
-1. Mikayla Thompkins , Maria Estrada, Anette Manjarrez, Dr.Doloc- Mihu, Dr.Robertson "World Cup Penalty, November 30th, 2026, Georgia Gwinnett College.  
-
+1. Mikayla Thompkins , Maria Estrada, Anette Manjarrez, Dr.Doloc- Mihu, Dr.Robertson "World Cup Penalty, November 30th, 2026, Georgia Gwinnett College.
+2. 
 ## :open_hands: Outreach
-
-Example:
 
 1. <b>TAP Expo</b>, October 1, 2026 - Georgia Gwinnett College: to promote the IT field and encourage college students to sign up for TAP.
 2. <b>Class Workshops</b>, Oct.29th - Nov.3rd, 2026, Georgia Gwinnett College: to promote the IT field to non-IT students.
-3. <b>CCSC Conference<b> Oct.23-24 - Brings together faculty, researchers, and students to advance undergraduate computer science education through peer-reviewed papers, hands-on workshops and student programming competitions
 4. <b>CREATES<b> Oct. 13th - The CREATES Conference showcases GGC students' academic research, experiential learning and creativity.
 
 ## :mag_right: Similar Projects
