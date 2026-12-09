@@ -38,7 +38,11 @@ You can select from a range of audiences or a single auidience. Examples:
 * [Technology Ambassador Program](https://tapggc.org/) <b>(TAP)</b> is a project-based class that provides a collaborative environment for students to work with their fellow classmates on a semester-long project using technologies of their choice. TAP strives to increase participation in IT through numerous outreach activities and workshops that are designed to showcase the creative and fun side of technology.
 <!-- Commercial Video stored in the Media folder will be linked here -->
 
-[Commercial Video](https://github.com/TAP-GGC/World-Cup_Penalty/media/videos/Commercial-Sphero)
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/18efbb5e-5774-40a8-99b9-575d77d33fb0" width="600" controls></video>
+</div>
+
+
 
 <!-- videos can also be dragged and dropped into markdown files if you want them embedded -->
 
