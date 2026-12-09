@@ -73,8 +73,8 @@ Participants progress through three hands-on difficulty levels to program their 
 3. **Level 3 — Cone Obstacle Course:** Mini cones are added to the center of the field to create a challenging obstacle course, pushing students to chain multiple movements and conditionals to navigate past the cones and score.
 
 ## :memo: Publications
-<!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
-Mikayla Thompkins, Maria Estrada, Anette Manjarrez, Dr. Anca Doloc-Mihu, and Dr. Cindy Robertson. *"The World Cup Penalty: Using Robots to Teach Basic Programming Skills."* 40th Annual Consortium for Computing Sciences in Colleges Southeastern Regional Conference (CCSC SE 2026), October 23–24, 2026.
+
+1. Mikayla Thompkins, Maria Estrada, Anette Manjarrez, Dr. Anca Doloc-Mihu, and Dr. Cindy Robertson. *"The World Cup Penalty: Using Robots to Teach Basic Programming Skills."* 40th Annual Consortium for Computing Sciences in Colleges Southeastern Regional Conference (CCSC SE 2026), October 23–24, 2026.
 
 ## :open_hands: Outreach
 
