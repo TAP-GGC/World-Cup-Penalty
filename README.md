@@ -90,7 +90,7 @@ By the end of the session, participants leave with a practical understanding of 
 
 If you're interested in more workshops that utilize Sphero, check out 
 * [Ball is Life](https://github.com/TAP-GGC/ball-is-life)
-* [Jedi Sphero](https://github.com/TAP-GGC/Jedi-Sphero)
+* [Jedi Sphero](https://github.com/TAP-GGC/Jedi)
 
 ## :computer: Technology
 <!-- be sure to use the alt text feature in case anybody viewing your repo is using  screen reader! you want your workshop to be as accessible as possible -->
