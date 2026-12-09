@@ -81,7 +81,7 @@ By the end of the session, participants leave with a practical understanding of 
 1. Mikayla Thompkins , Maria Estrada, Anette Manjarrez, Dr.Doloc- Mihu, Dr.Robertson "World Cup Penalty, November 30th, 2026, Georgia Gwinnett College.
 2. <b>CREATES<b> Oct. 13th - The CREATES Conference showcases GGC students' academic research, experiential learning and creativity.
 3. Mikayla Thompkins, Maria Estrada, Anette Manjarrez, Dr. Anca Doloc-Mihu, and Dr. Cindy Robertson. *"The World Cup Penalty: Using Robots to Teach Basic Programming Skills."* 40th Annual Consortium for Computing Sciences in Colleges Southeastern Regional Conference (CCSC SE 2026), October 23–24, 2026.
-4. 
+
 ## :open_hands: Outreach
 
 1. <b>TAP Expo</b>, October 1, 2026 - Georgia Gwinnett College: to promote the IT field and encourage college students to sign up for TAP.
