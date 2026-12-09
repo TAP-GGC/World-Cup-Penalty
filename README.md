@@ -79,12 +79,13 @@ By the end of the session, participants leave with a practical understanding of 
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
 1. Mikayla Thompkins , Maria Estrada, Anette Manjarrez, Dr.Doloc- Mihu, Dr.Robertson "World Cup Penalty, November 30th, 2026, Georgia Gwinnett College.
-2. 
+2. <b>CREATES<b> Oct. 13th - The CREATES Conference showcases GGC students' academic research, experiential learning and creativity.
+3. Mikayla Thompkins, Maria Estrada, Anette Manjarrez, Dr. Anca Doloc-Mihu, and Dr. Cindy Robertson. *"The World Cup Penalty: Using Robots to Teach Basic Programming Skills."* 40th Annual Consortium for Computing Sciences in Colleges Southeastern Regional Conference (CCSC SE 2026), October 23–24, 2026.
+4. 
 ## :open_hands: Outreach
 
 1. <b>TAP Expo</b>, October 1, 2026 - Georgia Gwinnett College: to promote the IT field and encourage college students to sign up for TAP.
 2. <b>Class Workshops</b>, Oct.29th - Nov.3rd, 2026, Georgia Gwinnett College: to promote the IT field to non-IT students.
-4. <b>CREATES<b> Oct. 13th - The CREATES Conference showcases GGC students' academic research, experiential learning and creativity.
 
 ## :mag_right: Similar Projects
 
@@ -100,7 +101,7 @@ If you're interested in more workshops that utilize Sphero, check out
 
 * [Sphero Edu](https://edu.sphero.com/code/editor/6d14c06c-41bc-40bf-a0b2-5f6def468508) is an interactive programming platform designed to teach coding and robotics through hands-on experimentation with Sphero robots (such as the Sphero BOLT).
 * The app supports multiple levels of programming—including Draw, Scratch-based drag-and-drop blocks, and text-based JavaScript/Python—allowing beginners to build algorithms visually without worrying about syntax errors while offering room to grow into text coding.
-* **Why we chose it:** We chose Sphero Edu paired with Sphero BOLT robots because it turns abstract programming concepts like conditionals (`if/else` statements), angles, speed, and loops into immediate, physical action. Simulating a World Cup penalty shootout gives participants a fun, intuitive goal where they can instantly see how changes in their code affect the robot's movement and accuracy on the field.
+* *Why we chose it:* We chose Sphero Edu paired with Sphero BOLT robots because it turns abstract programming concepts like conditionals (`if/else` statements), angles, speed, and loops into immediate, physical action. Simulating a World Cup penalty shootout gives participants a fun, intuitive goal where they can instantly see how changes in their code affect the robot's movement and accuracy on the field.
 
 <table align="center">
   <tr>
@@ -112,35 +113,36 @@ If you're interested in more workshops that utilize Sphero, check out
 
 ## Project Setup/Installation 
 [Watch Sphero Set Up](https://www.youtube.com/watch?v=SqOiO4TFXNo&t=247s)
+### 1. Sphero BOLT & Field Setup
+1. **Charge the Robot:** Place the Sphero BOLT in its inductive charging cradle and ensure it is fully charged (the LED matrix will glow solid blue/green when ready).
+2. **Place on the Field:** Set the Sphero BOLT on a flat tabletop or the World Cup Penalty field mat at the starting penalty spot facing the goal.
+3. **Open the App & Connect:** Open the **Sphero Edu** app on your computer, tablet, or phone and click **Connect Robot** (or select **Sphero BOLT** when prompted).
+4. **Match the Robot ID:** Hold your device near the Sphero BOLT and select the robot whose **4-character ID** (e.g., `SB-XXXX`) matches the ID printed on your robot's sticker or displayed on its LED matrix.
+5. **Aim & Verify Lights:** Confirm that the robot's LED matrix lights up upon connection, then use the **Aim** tool in Sphero Edu so the blue tail light points directly back toward you (ensuring `0°` aims straight toward the goal).
 
-## Opening Sphero Edu & Accessing Project Resources
-Use the links below to launch the coding workspace, review the activity guide, or download our pre-built World Cup Penalty programs:
+### 2. Workshop Slides & Reference Guides
+* **[Workshop Presentation Slides & Handouts](documents/workshop%20materials/)** — Access our full workshop slides and step-by-step participant instructions in the `documents/workshop materials/` folder.
+* **[View The Sphero Soccer Playbook (PDF)](documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)** — Reference guide explaining what each coding block does, plus a HEX color table for participants coding in JavaScript.
 
-* **[Open Sphero Edu Code](https://edu.sphero.com/code)** — Launches a blank Sphero Edu coding workspace (if you are not signed in, you will see a *"You have no programs"* screen where you can select **Create** to start a new program from scratch or import one of our code files below).
-* **[View The Sphero Soccer Playbook (PDF)](documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)** — A reference guide explaining what each coding block does, along with a HEX color table for participants coding in JavaScript.
-
-
-## Workshop Code Files (Block, Python & JavaScript)
-Download our completed World Cup Penalty code files from the [`code/`](code/) folder and import them directly into Sphero Edu:
-* **[Block Coding Version (Scratch Blocks)](code/NOVASPHERE1.lab.lab)** — Visual drag-and-drop `if/else` block code used for the main workshop activity.
-* **[Python Version](https://github.com/TAP-GGC/World-Cup-Penalty/tree/main/code/SpheroPython.lab)** — Text-based Python implementation of the penalty shootout logic.
-* **[JavaScript Version](code/SpheroJava.lab)** — Text-based JavaScript implementation for advanced learners.
-
-## CS First Installation Walkthrough
-[Click here to view instructions](/documents/tutorial%20materials/CS%20FIRST/CS%20First%20Walkthrough.md)
-
-### Getting to the game 
-[Click here to view instructions](/documents/tutorial%20materials/Getting%20to%20the%20Game.md)
-
+---
 ## Usage
-<i> Describe HOW to use your game. </i> 
-1. Drag the "roll _ at _ speed for_" , if _ then _ else _" and/or "if _ then _" blocks
-2. Depending if the condition is true or false add the movement block at any degree, speed,and duration to make the goal
-3. Line up your Sphero as far as you would like and place your Cozmo where every you would like
-4. Set up your block code and shoot your goal!
 
-## Short Demo Instructions 
-[Click here to watch our demo and play the game!](https://drive.google.com/drive/folders/1VSBAMRn0ynfLVAAhmxy-VwX4mKpvuwoM?usp=drive_link)
+### Getting Started in Sphero Edu
+1. **Launch the Workspace:** Click **[Open Sphero Edu Code](https://edu.sphero.com/code)**. If you are not signed in, you will land on a **"You have no programs"** window.
+2. **Start or Import a Program:**
+   * **To code from scratch:** Click **Create** (or the **+** button), name your program, choose **Blocks** (or **Text** for Python/JavaScript), and select **Sphero BOLT** as your robot.
+   * **To use our pre-built code:** Download one of our files below and import it into Sphero Edu:
+     * **[Block Coding Version (Scratch Blocks)](code/NOVASPHERE1.lab.lab)** — Drag-and-drop `if/else` block code used for the main workshop activity.
+     * **[Python Version](code/SpheroPython.lab)** — Text-based Python implementation of the penalty shootout logic.
+     * **[JavaScript Version](code/SpheroJava.lab)** — Text-based JavaScript implementation for advanced learners.
+
+### Playing the World Cup Penalty Shootout (3 Difficulty Levels)
+1. **Level 1 — Shoot Straight (Open Goal):** Start with an open goal. Use the `roll ___ at ___ speed for ___` block aimed straight ahead (`0°`) to practice controlling distance and speed to score.
+2. **Level 2 — Beat the Keeper (Cozmo Obstacle):** Place **Cozmo** (powered off, acting as a stationary goalkeeper) in the center of the goal. Use `if ___ then ___ else ___` (or `if ___ then ___`) conditional blocks and adjust your roll angles (degrees), speed, and duration so Sphero shoots **left or right** around Cozmo into the net.
+3. **Level 3 — Cone Obstacle Course:** Add mini cones in the middle of the field between Sphero and the goal to create an obstacle course. Chain multiple movement blocks and conditionals to navigate around the cones and score past Cozmo!
+
+## Short Demo Instructions
+* **[Click here to watch our demo and play the game!](https://drive.google.com/drive/folders/1VSBAMRn0ynfLVAAhmxy-VwX4mKpvuwoM?usp=drive_link)**
 
 
 
