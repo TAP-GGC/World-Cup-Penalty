@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/c5e01626-f8d5-4df1-8162-69262450f416
-
 <!-- height or width of logo may be adjusted -->
 <!-- This section is where you will replace the link to your transparent logo, the title of your project, and the very short desciptor of your project -->
 <!-- If you used Canva to make your icon and don't want to pay for a background remover, you can use the website https://www.remove.bg/ to do so -->
@@ -141,7 +137,7 @@ If you're interested in more workshops that utilize Sphero, check out
 3. **Level 3 — Cone Obstacle Course:** Add mini cones in the middle of the field between Sphero and the goal to create an obstacle course. Chain multiple movement blocks and conditionals to navigate around the cones and score past Cozmo!
 
 ## Short Demo Instructions
-* **[Click here to watch our demo and play the game!](https://drive.google.com/drive/folders/1VSBAMRn0ynfLVAAhmxy-VwX4mKpvuwoM?usp=drive_link)**
+https://github.com/user-attachments/assets/c5e01626-f8d5-4df1-8162-69262450f416
 
 
 
