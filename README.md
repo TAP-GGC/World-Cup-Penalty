@@ -107,16 +107,14 @@ If you're interested in more workshops that utilize Sphero, check out
 
 ## Project Setup/Installation 
 [Watch Sphero Set Up](https://www.youtube.com/watch?v=SqOiO4TFXNo&t=247s)
-### 1. Sphero BOLT & Field Setup
+
+<b>Sphero BOLT & Field Setup</b>
+
 1. **Charge the Robot:** Place the Sphero BOLT in its inductive charging cradle and ensure it is fully charged (the LED matrix will glow solid blue/green when ready).
 2. **Place on the Field:** Set the Sphero BOLT on a flat tabletop or the World Cup Penalty field mat at the starting penalty spot facing the goal.
 3. **Open the App & Connect:** Open the **Sphero Edu** app on your computer, tablet, or phone and click **Connect Robot** (or select **Sphero BOLT** when prompted).
 4. **Match the Robot ID:** Hold your device near the Sphero BOLT and select the robot whose **4-character ID** (e.g., `SB-XXXX`) matches the ID printed on your robot's sticker or displayed on its LED matrix.
 5. **Aim & Verify Lights:** Confirm that the robot's LED matrix lights up upon connection, then use the **Aim** tool in Sphero Edu so the blue tail light points directly back toward you (ensuring `0°` aims straight toward the goal).
-
-### 2. Workshop Slides & Reference Guides
-* **[Workshop Presentation Slides & Handouts](documents/workshop%20materials/)** — Access our full workshop slides and step-by-step participant instructions in the `documents/workshop materials/` folder.
-* **[View The Sphero Soccer Playbook (PDF)](documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)** — Reference guide explaining what each coding block does, plus a HEX color table for participants coding in JavaScript.
 
 ---
 ## Usage
@@ -138,5 +136,8 @@ If you're interested in more workshops that utilize Sphero, check out
 ## Short Demo Instructions
 https://github.com/user-attachments/assets/c5e01626-f8d5-4df1-8162-69262450f416
 
-
+## Workshop Instructions
+Workshop Slides & Reference Guides
+* **[Workshop Presentation Slides & Handouts](documents/workshop%20materials/)** — Access our full workshop slides and step-by-step participant instructions in the `documents/workshop materials/` folder.
+* **[View The Sphero Soccer Playbook (PDF)](documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)** — Reference guide explaining what each coding block does, plus a HEX color table for participants coding in JavaScript.
 
