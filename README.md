@@ -143,8 +143,3 @@ Access our full workshop slides and step-by-step participant instructions in the
 * Handouts [Sphero Soccer Playbook (PDF)](documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)
 * Workshop questions [List](documents/workshop%20materials/WorkshopQuestions.pdf)
 
-
-& Reference Guides
-* **[Workshop Presentation Slides & Handouts](documents/workshop%20materials/)** — 
-* **[View The (documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)** — Reference guide explaining what each coding block does, plus a HEX color table for participants coding in JavaScript.
-
