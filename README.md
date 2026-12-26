@@ -135,13 +135,13 @@ If you're interested in more workshops that utilize Sphero, check out
 
 ## Short Demo Instructions
 Click the image below to watch a demo for the project <br>
-[<img align="center" src= "media/WorldCupDemolImage.png" width="400" height="">](https://archive.org/details/world-cup-demo-tap)
+[<img align="center" src= "media/WorldCupDemoImage.png" width="400" height="">](https://archive.org/details/world-cup-demo-tap)
 
 ## Workshop Instructions
 Access our full workshop slides and step-by-step participant instructions in the `documents/workshop materials/` folder:
-* Workshop Slides [PDF](documents/workshop materials/TAPWorkshop.pdf) [PowerPoint](documents/workshop materials/TAP-Workshop.pptx)
-* Handouts [Sphero Soccer Playbook (PDF)](documents/workshop materials/The Sphero Soccer Playbook.pdf)
-* Workshop questions [List](documents/workshop materials/WorkshopQuestions.pdf)
+* Workshop Slides [PDF](documents/workshop%20materials/TAPWorkshop.pdf) [PowerPoint](documents/workshop%20materials/TAP-Workshop.pptx)
+* Handouts [Sphero Soccer Playbook (PDF)](documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)
+* Workshop questions [List](documents/workshop%20materials/WorkshopQuestions.pdf)
 
 
 & Reference Guides
