@@ -30,17 +30,16 @@ You can select from a range of audiences or a single auidience. Examples:
   You will be presenting most often to your peers who are taking introductory technology classes, so more often than not you should be including college in your target audience range. 
 -->
 * <b>Difficulty Level:</b> Beginner, Intermediate 
-* <b>Target Audience:</b> K12 - College
-* <b>Duration of Workshop:</b> (1 hour, 30 minutes,) 
-* <b>Needed Materials:</b>  (Tablets, sphero, Cozmo.)
+* <b>Target Audience:</b> K12, College
+* <b>Duration of Workshop:</b> (1 hour, 30 minutes) 
+* <b>Needed Materials:</b>  (Tablets, Sphero, Cozmo)
 * <b>Learning Outcomes:</b> The learning outcome of this workshop is to teach K–12 and college students basic programming skills using block coding. Students will learn how to use if/then and if/else statements to create decisions and outcomes within a World Cup Penalty. They will develop problem-solving, logical thinking, and creativity skills while learning the basics of computer programming.
 * <b>Your Main Technology</b> The main technology used in this workshop is block-based programming. Students will use visual coding blocks to understand programming concepts, create conditional statements, and control the outcomes.
 * [Technology Ambassador Program](https://tapggc.org/) <b>(TAP)</b> is a project-based class that provides a collaborative environment for students to work with their fellow classmates on a semester-long project using technologies of their choice. TAP strives to increase participation in IT through numerous outreach activities and workshops that are designed to showcase the creative and fun side of technology.
-<!-- Commercial Video stored in the Media folder will be linked here -->
 
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/18efbb5e-5774-40a8-99b9-575d77d33fb0" width="600" controls></video>
-</div>
+<!-- Commercial Video stored in the Media folder will be linked here -->
+Click the image below to watch a 30 second commercial for the project <br> <br>
+[<img align="center" src= "media/WorldCupCommercialImage.png" width="400" height="">](https://archive.org/details/world-cup-commercial-tap )
 
 
 
