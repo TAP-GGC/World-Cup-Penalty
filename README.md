@@ -73,7 +73,7 @@ Participants progress through three hands-on difficulty levels to program their 
 
 ## :memo: Publications
 
-Mikayla Thompkins, Maria Estrada, Anette Manjarrez, Dr. Anca Doloc-Mihu, and Dr. Cindy Robertson. *"The World Cup Penalty: Using Robots to Teach Basic Programming Skills."* [Consortium for Computing Sciences in Colleges: Southeastern](https://www.ccsc.org/southeastern/conference.php?year=2026) (CCSC:SE 2026), October 23-24, 2026, East Tennessee State University, TN, USA.  [Poster](documents/documents/WorldCupPenalty-poster.pdf), [Abstract](documents/documents/TheWorldCup - Abstract.pdf)
+Mikayla Thompkins, Maria Estrada, Anette Manjarrez, Dr. Anca Doloc-Mihu, and Dr. Cindy Robertson. *"The World Cup Penalty: Using Robots to Teach Basic Programming Skills."* [Consortium for Computing Sciences in Colleges: Southeastern](https://www.ccsc.org/southeastern/conference.php?year=2026) (CCSC:SE 2026), October 23-24, 2026, East Tennessee State University, TN, USA.  [Poster](documents/documents/WorldCupPenalty-poster.pdf), [Abstract](documents/documents/TheWorldCup-Abstract.pdf)
 
 ## :open_hands: Outreach
 
