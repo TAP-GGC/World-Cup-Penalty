@@ -134,10 +134,17 @@ If you're interested in more workshops that utilize Sphero, check out
 3. **Level 3 — Cone Obstacle Course:** Add mini cones in the middle of the field between Sphero and the goal to create an obstacle course. Chain multiple movement blocks and conditionals to navigate around the cones and score past Cozmo!
 
 ## Short Demo Instructions
-https://github.com/user-attachments/assets/c5e01626-f8d5-4df1-8162-69262450f416
+Click the image below to watch a demo for the project <br>
+[<img align="center" src= "media/WorldCupDemolImage.png" width="400" height="">](https://archive.org/details/world-cup-demo-tap)
 
 ## Workshop Instructions
-Workshop Slides & Reference Guides
-* **[Workshop Presentation Slides & Handouts](documents/workshop%20materials/)** — Access our full workshop slides and step-by-step participant instructions in the `documents/workshop materials/` folder.
-* **[View The Sphero Soccer Playbook (PDF)](documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)** — Reference guide explaining what each coding block does, plus a HEX color table for participants coding in JavaScript.
+Access our full workshop slides and step-by-step participant instructions in the `documents/workshop materials/` folder:
+* Workshop Slides [PDF](documents/workshop materials/TAPWorkshop.pdf) [PowerPoint](documents/workshop materials/TAP-Workshop.pptx)
+* Handouts [Sphero Soccer Playbook (PDF)](documents/workshop materials/The Sphero Soccer Playbook.pdf)
+* Workshop questions [List](documents/workshop materials/WorkshopQuestions.pdf)
+
+
+& Reference Guides
+* **[Workshop Presentation Slides & Handouts](documents/workshop%20materials/)** — 
+* **[View The (documents/workshop%20materials/The%20Sphero%20Soccer%20Playbook.pdf)** — Reference guide explaining what each coding block does, plus a HEX color table for participants coding in JavaScript.
 
