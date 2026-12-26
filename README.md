@@ -79,7 +79,7 @@ Mikayla Thompkins, Maria Estrada, Anette Manjarrez, Dr. Anca Doloc-Mihu, and Dr.
 
 1. <b>TAP Expo</b>, October 1, 2026 - Georgia Gwinnett College: to promote the IT field and encourage college students to sign up for TAP.
 2. <b>Class Workshops</b>, Oct.29th - Nov.3rd, 2026, Georgia Gwinnett College: to promote the IT field to non-IT students.
-3. <b>CREATES<b> Oct. 13th - The CREATES Conference showcases GGC students' academic research, experiential learning and creativity.
+3. <b>CREATES</b>, Oct. 13th, 2026 - Georgia Gwinnett College: to showcase GGC students' academic research, experiential learning and creativity.
 
 ## :mag_right: Similar Projects
 
